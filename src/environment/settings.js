@@ -1,0 +1,37 @@
+export const environmentSettings = {
+  camera: { spanY: 8.60, aimY: 2.28, portraitLift: 0.24, far: 136 },
+  sky: { stars: 930 },
+  aurora: [
+    { center: -15, spread: 13, altitude: 11.8, height: 7.0, depth: 47, phase: 3.6, intensity: 0.62, wind: 0.057,
+      lower: [0.020, 0.151, 0.145], upper: [0.076, 0.038, 0.160] },
+    { center: 15, spread: 16, altitude: 8.0, height: 7.8, depth: 39, phase: 0.4, intensity: 0.88, wind: 0.068,
+      lower: [0.030, 0.199, 0.144], upper: [0.046, 0.080, 0.194] },
+    { center: 18, spread: 17, altitude: 12.0, height: 6.8, depth: 51, phase: 0.9, intensity: 0.57, wind: 0.045,
+      lower: [0.011, 0.075, 0.124], upper: [0.195, 0.063, 0.224] },
+  ],
+  mountains: [
+    { depth: 59, stretch: 25, width: 178, height: 10.7, phase: 225, snowline: 2.25, haze: 0.52 },
+    { depth: 31, stretch: 20, width: 123, height: 6.1, phase: 481, snowline: 1.38, haze: 0.17 },
+  ],
+  lake: {
+    size: 220,
+    reflectionScale: 0.31,
+    reflectionMaxWidth: 576,
+    reflectionMaxHeight: 384,
+    reflectionStrength: 0.43,
+    portraitReflectionReduction: 0.20,
+    frostScale: 0.86,
+    snowThreshold: 0.54,
+    rippleStrength: 0.37,
+  },
+  snow: {
+    approach: { count: 227, z: [-50, -12], endZ: [5.0, 12.3], width: 35, height: [8, 16],
+      duration: [18, 35], size: [0.065, 0.131], opacity: [0.29, 0.50] },
+    recede: { count: 136, z: [-1, 12], endZ: [-36, -10], width: 26, height: [5.8, 13],
+      duration: [15, 28], size: [0.053, 0.115], opacity: [0.24, 0.44] },
+    drift: { count: 409, z: [-60, 9.8], width: 58, height: [8, 18],
+      duration: [18, 41], size: [0.029, 0.095], opacity: [0.16, 0.36] },
+    settle: { count: 136, x: [-17, 17], z: [-22, 10], height: [2.4, 8.2],
+      speed: [0.35, 0.72], rest: [2.1, 4.3], size: [0.064, 0.135], opacity: [0.26, 0.47] },
+  },
+};

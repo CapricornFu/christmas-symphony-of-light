@@ -1,0 +1,141 @@
+.experience:fullscreen {
+  inline-size: 100%;
+  block-size: 100%;
+  min-block-size: 0;
+}
+
+.experience-header {
+  --controls-edge: max(clamp(12px, 3.7vw, 64px), calc(env(safe-area-inset-right, 0px) + 8px));
+}
+
+.experience-controls {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: max(clamp(12px, 4vh, 44px), calc(env(safe-area-inset-top, 0px) + 8px));
+  inset-inline-end: var(--controls-edge);
+  display: flex;
+  gap: 2px;
+  pointer-events: none;
+}
+
+.experience-controls[hidden], .experience-control[hidden] { display: none; }
+
+.experience-control {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  inline-size: 44px;
+  block-size: 44px;
+  border: 0;
+  background: transparent;
+  color: #d6e2f1;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.experience-control svg {
+  inline-size: 23px;
+  block-size: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: .88;
+}
+
+.experience-control .replay-play { fill: currentColor; stroke: none; }
+
+.experience-control[aria-disabled="true"] { cursor: default; }
+.experience-control[aria-disabled="true"] svg { opacity: .38; }
+.experience-control:not([aria-disabled="true"]):is(:hover,:focus-visible) svg { opacity: 1; }
+.experience-control:focus-visible { outline: 1px solid #bca782; outline-offset: -3px; border-radius: 3px; }
+.fullscreen-exit, .experience-control[data-active] .fullscreen-enter { display: none; }
+.experience-control[data-active] .fullscreen-exit { display: initial; }
+
+.music-control .music-slash { display: none; }
+.music-control:is([data-music-state="off"], [data-music-state="paused"], [data-music-state="error"], [data-music-state="interrupted"], [data-music-state="unavailable"]) .music-slash { display: initial; }
+.music-control[data-music-state="playing"] { color: #f1e9d6; }
+.music-control[data-music-state="playing"] svg { opacity: 1; }
+.music-control .music-loading-ring {
+  position: absolute;
+  display: none;
+  inset: 4px;
+  inline-size: 36px;
+  block-size: 36px;
+  color: #bca782;
+  stroke-width: 1.25;
+  stroke-dasharray: 25 76;
+  pointer-events: none;
+}
+.music-control[data-music-state="loading"] .music-loading-ring {
+  display: block;
+  animation: music-loading 1.25s linear infinite;
+}
+@keyframes music-loading { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .music-control[data-music-state="loading"] .music-loading-ring { animation: none; }
+}
+
+.control-tooltip, .controls-status {
+  margin: 0;
+  color: #dce6f5;
+  background: #0c1624ed;
+  padding: 5px 8px;
+  border-radius: 3px;
+  font: 12px / 1.3 system-ui, sans-serif;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.control-tooltip { position: absolute; inset: 100% 0 auto auto; visibility: hidden; }
+.experience-control:focus-visible .control-tooltip { visibility: visible; }
+@media (hover: hover) {
+  .experience-control:hover .control-tooltip { visibility: visible; }
+}
+
+.controls-status {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: max(calc(clamp(12px, 4vh, 44px) + 48px), calc(env(safe-area-inset-top, 0px) + 56px));
+  inset-inline-end: max(12px, calc(env(safe-area-inset-right, 0px) + 8px));
+  max-inline-size: min(calc(100% - 24px), 24ch);
+  white-space: normal;
+}
+.controls-status:empty { padding: 0; }
+
+.music-status {
+  position: absolute;
+  z-index: 1;
+  inset-block-start: calc(100% + 28px);
+  inset-inline-end: 0;
+  inline-size: max-content;
+  max-inline-size: min(210px, calc(100vw - var(--controls-edge) - var(--controls-edge)));
+  margin: 0;
+  padding: 5px 8px;
+  border-radius: 3px;
+  color: #dce6f5;
+  background: #0c1624ed;
+  font: 12px / 1.3 system-ui, sans-serif;
+  text-align: end;
+  pointer-events: none;
+}
+.music-status:empty { padding: 0; }
+
+@media (max-aspect-ratio: 5/6) {
+  .experience-controls {
+    position: relative;
+    inset: auto;
+    inline-size: max-content;
+    margin-block-start: clamp(12px, 1.55svh, 24px);
+    margin-inline: auto var(--controls-edge);
+  }
+
+  .controls-status {
+    position: static;
+    inline-size: max-content;
+    margin-block-start: 4px;
+    margin-inline: auto var(--controls-edge);
+  }
+}
