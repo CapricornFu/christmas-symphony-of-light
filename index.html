@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#030710" />
+    <title>Christmas — A Symphony of Light</title>
+    <meta name="description" content="Celebrate Christmas with an interactive tree of light, dancing auroras, falling snow, original music, and festive greetings to share." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://capricornfu.github.io/christmas-symphony-of-light/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Christmas — A Symphony of Light" />
+    <meta property="og:description" content="May your world be filled with light. Experience the magic of Christmas through light, music, and a world of winter wonder." />
+    <meta property="og:site_name" content="Christmas — A Symphony of Light" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:url" content="https://capricornfu.github.io/christmas-symphony-of-light/" />
+    <meta property="og:image" content="https://capricornfu.github.io/christmas-symphony-of-light/assets/social/christmas-og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A luminous Christmas tree beneath the northern lights, surrounded by festive gifts and a snow-covered mountain landscape." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Christmas — A Symphony of Light" />
+    <meta name="twitter:description" content="May your world be filled with light. Experience the magic of Christmas through light, music, and a world of winter wonder." />
+    <meta name="twitter:image" content="https://capricornfu.github.io/christmas-symphony-of-light/assets/social/christmas-og-image.jpg" />
+    <meta name="twitter:image:alt" content="A luminous Christmas tree beneath the northern lights, surrounded by festive gifts and a snow-covered mountain landscape." />
+    <link rel="icon" type="image/x-icon" href="/christmas-symphony-of-light/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/christmas-symphony-of-light/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/christmas-symphony-of-light/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="/christmas-symphony-of-light/favicon-96x96.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/christmas-symphony-of-light/apple-touch-icon.png" />
+    <style>
+      :root {
+        color-scheme: dark;
+        background: #030710;
+        color: #e5edf9;
+        font-family: system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+
+      .experience {
+        position: relative;
+        min-height: 100vh;
+        min-height: 100svh;
+        isolation: isolate;
+        overflow: clip;
+        background: radial-gradient(ellipse at 50% 58%, #0f1c33, #030710 68%);
+      }
+
+      .stage { position: absolute; inset: 0; }
+      .stage canvas { display: block; width: 100%; height: 100%; visibility: hidden; }
+      .stage[data-ready] canvas { visibility: visible; }
+
+      .experience-header {
+        --title-top: max(clamp(22px, 4.4vh, 52px), env(safe-area-inset-top));
+      }
+
+      .title {
+        position: absolute;
+        top: var(--title-top);
+        left: max(clamp(22px, 4.2vw, 68px), env(safe-area-inset-left));
+        margin: 0;
+        font: 400 clamp(24px, 2.8vw, 44px) / 1.02 Georgia, 'Times New Roman', serif;
+        letter-spacing: -0.04em;
+        text-wrap: balance;
+        text-shadow: 0 0 24px #030710;
+        pointer-events: none;
+      }
+
+      .title span {
+        display: block;
+        margin-top: 0.7em;
+        color: #9eb2ce;
+        font: 500 0.3em / 1.45 system-ui, sans-serif;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+      }
+
+      .stage-message {
+        position: absolute;
+        inset: 50% auto auto 50%;
+        width: min(29rem, calc(100% - 3rem));
+        margin: 0;
+        color: #d9e6f8;
+        line-height: 1.55;
+        text-align: center;
+        transform: translate(-50%, -50%);
+      }
+
+      @media (max-aspect-ratio: 5/6) {
+        .experience:not(:fullscreen) { --portrait-safe-bottom: env(safe-area-inset-bottom, 0px); }
+        .experience-header {
+          position: absolute;
+          inset: var(--title-top) 0 auto;
+          pointer-events: none;
+        }
+        .title { position: static; margin-inline: 22px; text-align: center; }
+        .title span { font-size: 10px; }
+      }
+
+      @supports (height: 100dvh) {
+        @media (max-aspect-ratio: 5/6) {
+          .experience:not(:fullscreen) {
+            block-size: 100dvh;
+            min-block-size: 0;
+          }
+          .experience:not(:fullscreen) .experience-header {
+            --title-top: max(clamp(22px, 4.4dvh, 52px), env(safe-area-inset-top));
+          }
+        }
+      }
+    </style>
+    <script type="module" crossorigin src="/christmas-symphony-of-light/assets/index-DoiifZyr.js"></script>
+    <link rel="stylesheet" crossorigin href="/christmas-symphony-of-light/assets/index-C6P-BMWa.css">
+  </head>
+  <body>
+    <main class="experience" id="experience">
+      <div class="stage" id="stage" role="img" aria-label="A silver-blue Christmas tree formed from thousands of points of light, wrapped in a luminous spiral and topped with a star"></div>
+      <header class="experience-header">
+        <h1 class="title">Christmas <span>A Symphony of Light</span></h1>
+        <div class="experience-controls" role="group" aria-label="Experience controls" hidden>
+          <button class="experience-control music-control" type="button" data-music data-music-state="off" aria-label="Enable music" aria-busy="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M9 18V5.5l11-2v12.5M9 18c0 1.5-1.6 2.8-3.5 2.8S2.5 20 2.5 18.6 4.1 16 6 16s3 .6 3 2Zm11-2c0 1.5-1.6 2.8-3.5 2.8s-3-.8-3-2.2 1.6-2.6 3.5-2.6 3 .6 3 2Z" />
+              <path class="music-slash" d="M3 3l18 18" />
+            </svg>
+            <svg class="music-loading-ring" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><circle cx="18" cy="18" r="16" /></svg>
+            <span class="control-tooltip" aria-hidden="true">Enable music</span>
+          </button>
+          <button class="experience-control" type="button" data-replay aria-label="Replay Christmas animation" aria-disabled="true" aria-keyshortcuts="R">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M3.5 4.5v5h5M4.1 9.5a8.5 8.5 0 1 1 .9 8" />
+              <path class="replay-play" d="M10.25 8.75v6.5l5.7-3.25Z" />
+            </svg>
+            <span class="control-tooltip" aria-hidden="true">Replay</span>
+          </button>
+          <button class="experience-control" type="button" data-fullscreen aria-label="Enter fullscreen" aria-keyshortcuts="F" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path class="fullscreen-enter" d="M9.25 3.5H3.5v5.75M14.75 3.5h5.75v5.75M3.5 14.75v5.75h5.75m11.25-5.75v5.75h-5.75" />
+              <path class="fullscreen-exit" d="M3.5 9.25h5.75V3.5m11.25 5.75h-5.75V3.5M3.5 14.75h5.75v5.75m11.25-5.75h-5.75v5.75" />
+            </svg>
+            <span class="control-tooltip" aria-hidden="true">Fullscreen</span>
+          </button>
+          <button class="experience-control" type="button" data-share aria-label="Share" aria-haspopup="dialog" aria-controls="share-dialog" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M10 4H6.5A3.5 3.5 0 0 0 3 7.5v10A3.5 3.5 0 0 0 6.5 21h11a3.5 3.5 0 0 0 3.5-3.5V15" />
+              <path d="M14 2.5 22 9l-8 6.5V11c-4.4 0-6.8 2-7.6 5.8C5 12.2 7.1 7.5 14 7.1Z" fill="currentColor" stroke="none" />
+            </svg>
+            <span class="control-tooltip" aria-hidden="true">Share</span>
+          </button>
+          <p class="music-status" role="status" aria-atomic="true"></p>
+        </div>
+        <p class="controls-status" role="status"></p>
+      </header>
+      <section class="greeting" id="greeting" aria-labelledby="greeting-title" hidden>
+        <div class="greeting-layout">
+          <div class="greeting-main">
+            <h2 class="greeting-title" id="greeting-title"><span>Merry</span> Christmas</h2>
+            <p class="greeting-date">25 December</p>
+          </div>
+          <div class="greeting-support">
+            <div class="greeting-row">
+              <div class="greeting-wishes" aria-live="off"></div>
+              <button class="greeting-arrow greeting-previous" type="button" aria-label="Previous blessing" hidden></button>
+              <button class="greeting-pause" type="button" aria-label="Pause automatic blessing rotation" aria-pressed="false" hidden></button>
+              <button class="greeting-arrow greeting-next" type="button" aria-label="Next blessing" hidden></button>
+            </div>
+            <p class="greeting-motto">Peace · Love · Joy</p>
+            <p class="greeting-hint" aria-hidden="true" hidden></p>
+          </div>
+        </div>
+      </section>
+      <dialog class="share-dialog" id="share-dialog" aria-labelledby="share-title" aria-modal="true" data-mode="qr">
+        <div class="share-panel">
+          <header class="share-header">
+            <h2 class="share-title" id="share-title">Share the light</h2>
+            <button class="share-close" type="button" data-share-close aria-label="Close share dialog" autofocus>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 6 12 12M18 6 6 18" /></svg>
+            </button>
+          </header>
+          <div class="share-modes" role="group" aria-label="Sharing method">
+            <button type="button" data-share-mode="qr" aria-pressed="true"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h4v4h-4m-3 0v-3m7-4h.01"/><path d="M6 6h1v1H6zm11 0h1v1h-1zM6 17h1v1H6z" fill="currentColor" stroke="none"/></svg><span>QR Code</span></button>
+            <button type="button" data-share-mode="poster" aria-pressed="false"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m3.5 17 5-5 3.5 3.5 4.5-5L21 15"/></svg><span>Greeting Poster</span></button>
+          </div>
+          <div class="share-formats" role="group" aria-label="Poster format" hidden>
+            <button type="button" data-share-format="desktop" aria-pressed="false"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg><span>Desktop</span></button>
+            <button type="button" data-share-format="mobile" aria-pressed="false"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10 5h4m-2 13.5h.01"/></svg><span>Mobile</span></button>
+          </div>
+          <div class="share-preview" aria-busy="false">
+            <img class="share-image" alt="" hidden />
+            <p class="share-load-status" role="status" aria-live="polite">Loading image…</p>
+            <button class="share-retry" type="button" data-share-retry hidden><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 4.5v5h5M4.1 9.5a8.5 8.5 0 1 1 .9 8"/></svg><span>Retry</span></button>
+          </div>
+          <div class="share-actions">
+            <button type="button" data-share-copy><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13.5a4 4 0 0 0 6 .5l4-4a4 4 0 0 0-5.7-5.7L12 6.6m2 3.9a4 4 0 0 0-6-.5l-4 4a4 4 0 0 0 5.7 5.7l2.3-2.3"/></svg><span>Copy link</span></button>
+            <a data-share-download hidden download><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span>Download</span></a>
+            <a data-share-original hidden target="_blank" rel="noopener"><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 4h7v7m0-7L10 14M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg><span>Open original</span></a>
+            <button type="button" data-share-native hidden><svg class="share-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 4H6.5A3.5 3.5 0 0 0 3 7.5v10A3.5 3.5 0 0 0 6.5 21h11a3.5 3.5 0 0 0 3.5-3.5V15"/><path d="M14 2.5 22 9l-8 6.5V11c-4.4 0-6.8 2-7.6 5.8C5 12.2 7.1 7.5 14 7.1Z" fill="currentColor" stroke="none"/></svg><span>Share image</span></button>
+          </div>
+          <p class="share-feedback" role="status" aria-live="polite" aria-atomic="true">
+            <svg class="share-icon" data-share-feedback-icon="check" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5 5.5-5.5"/></svg>
+            <svg class="share-icon" data-share-feedback-icon="download" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>
+            <svg class="share-icon" data-share-feedback-icon="external" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M13 4h7v7m0-7L10 14M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></svg>
+            <svg class="share-icon" data-share-feedback-icon="share" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M10 4H6.5A3.5 3.5 0 0 0 3 7.5v10A3.5 3.5 0 0 0 6.5 21h11a3.5 3.5 0 0 0 3.5-3.5V15"/><path d="M14 2.5 22 9l-8 6.5V11c-4.4 0-6.8 2-7.6 5.8C5 12.2 7.1 7.5 14 7.1Z" fill="currentColor" stroke="none"/></svg>
+            <svg class="share-icon" data-share-feedback-icon="info" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg>
+            <svg class="share-icon" data-share-feedback-icon="warning" viewBox="0 0 24 24" aria-hidden="true" focusable="false" hidden><path d="M10.3 4.8a2 2 0 0 1 3.4 0l8 14A1.5 1.5 0 0 1 20.4 21H3.6a1.5 1.5 0 0 1-1.3-2.2zM12 9v5m0 3h.01"/></svg>
+            <span data-share-feedback-text></span>
+          </p>
+          <label class="share-link-fallback" hidden>Link to copy
+            <input type="url" readonly aria-label="Canonical sharing link" />
+          </label>
+        </div>
+      </dialog>
+      <p class="stage-message" id="stage-message" role="status" hidden></p>
+      <noscript><p class="stage-message">Enable JavaScript to view the Christmas tree.</p></noscript>
+    </main>
+  </body>
+</html>
